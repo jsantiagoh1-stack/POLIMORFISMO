@@ -1,0 +1,8 @@
+package EJERCICIO_9;
+
+public class Guitarra extends Instrumento {
+    @Override
+    public void tocar() {
+        System.out.println("LA GUITARRA SUENA: ¡STRUM, STRUM!");
+    }
+}
